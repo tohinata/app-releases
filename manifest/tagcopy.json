@@ -2,11 +2,11 @@
     "app":  "tagcopy",
     "name":  "태그 복사",
     "platform":  "android",
-    "version":  "1.0.2",
-    "versionCode":  3,
-    "url":  "https://github.com/tohinata/app-releases/releases/download/tagcopy-v1.0.2/tossQuiz-app-1.0.2.apk",
-    "sha256":  "e90f3d6734fa6844e2deff261e0b0464ed1acd257f3c08804e00b81dbc50ccce",
-    "size":  3527733,
-    "notes":  "- **상자 쌓기** 방식 추가 — 토스 `상자 쌓기` 에서 좌우로 빠르게 오가는 상자가 **마지막으로 쌓은 상자 위에 오는 순간** `지금!` 버튼을 대신 누르고, 멈출 때까지 계속 쌓습니다\n- 코인 20 처럼 **화면 캡처로 매 프레임** 봅니다. 가만히 있는 연보라 상자 = 탑, 탑 위에서 움직이는 상자 = 놓을 상자로 구분하고, 속도를 재서 **누르는 데 걸리는 시간만큼 미리** 누릅니다\n- 지켜보는 동안 버블에 **누른 횟수**가 표시됩니다. 버블을 누르면 멈추고, 움직이는 상자가 10초 동안 안 보이면(성공·실패 화면) 저절로 멈춥니다\n- 메뉴 설정에 **타이밍 보정(ms)** 추가 — 늦게 쌓이면 올리고, 일찍 쌓이면 내립니다\n- **연습 모드** — 실제 게임과 같은 색·속도(느림·보통·실전)의 연습 화면. 플로팅을 켜 둔 채 시작하면 앱이 대신 쌓는지 확인할 수 있고, 끝나면 평균 몇 ms 늦거나 일렀는지와 맞는 보정값을 알려 주며 바로 바꿀 수 있습니다\n- `상자 쌓기` 메뉴를 한 번 자동으로 넣어 둡니다 (지우면 다시 생기지 않음)",
-    "publishedAt":  "2026-12-04T08:14:51+09:00"
+    "version":  "1.0.3",
+    "versionCode":  4,
+    "url":  "https://github.com/tohinata/app-releases/releases/download/tagcopy-v1.0.3/tossQuiz-app-1.0.3.apk",
+    "sha256":  "e7660b94fe9feab0c819fb1645decde7b59508e90fa50e9a77017e3cebf24f6e",
+    "size":  3530365,
+    "notes":  "- 수정 사항 반영",
+    "publishedAt":  "2026-12-04T08:31:25+09:00"
 }
