@@ -2,11 +2,11 @@
     "app":  "tagcopy",
     "name":  "태그 복사",
     "platform":  "android",
-    "version":  "1.0.3",
-    "versionCode":  4,
-    "url":  "https://github.com/tohinata/app-releases/releases/download/tagcopy-v1.0.3/tossQuiz-app-1.0.3.apk",
-    "sha256":  "e7660b94fe9feab0c819fb1645decde7b59508e90fa50e9a77017e3cebf24f6e",
-    "size":  3530365,
+    "version":  "1.0.4",
+    "versionCode":  5,
+    "url":  "https://github.com/tohinata/app-releases/releases/download/tagcopy-v1.0.4/tossQuiz-app-1.0.4.apk",
+    "sha256":  "0e5023a33abeaa96cfd056c57b7177726292beefdd4d9be82623c617767be48d",
+    "size":  3531957,
     "notes":  "- 수정 사항 반영",
-    "publishedAt":  "2026-12-04T08:31:25+09:00"
+    "publishedAt":  "2026-12-04T08:48:24+09:00"
 }
