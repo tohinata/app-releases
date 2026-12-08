@@ -1,8 +1,8 @@
 # 오토클릭
 
-## ⬇ [AutoClicker-1.19.0.apk 받기](https://github.com/tohinata/app-releases/releases/download/autoclicker-v1.19.0/AutoClicker-1.19.0.apk)
+## ⬇ [AutoClicker-1.19.1.apk 받기](https://github.com/tohinata/app-releases/releases/download/autoclicker-v1.19.1/AutoClicker-1.19.1.apk)
 
-안드로이드 · 버전 **1.19.0** · 0.8MB · 2026-10-23
+안드로이드 · 버전 **1.19.1** · 0.8MB · 2026-12-09
 
 폰에서 이 페이지를 열고 위 링크를 누르면 APK 를 받습니다. 받은 파일을 열어 설치하세요.
 
@@ -13,7 +13,11 @@
 
 제목을 누르면 그 버전 릴리스(설치 파일)로 갑니다.
 
-### [1.19.0 — 2026-10-23 (최신)](https://github.com/tohinata/app-releases/releases/tag/autoclicker-v1.19.0)
+### [1.19.1 — 2026-12-09 (최신)](https://github.com/tohinata/app-releases/releases/tag/autoclicker-v1.19.1)
+
+- 수정 사항 반영
+
+### [1.19.0 — 2026-10-23](https://github.com/tohinata/app-releases/releases/tag/autoclicker-v1.19.0)
 
 - 검은 화면(가짜 잠금) 모드 — 조작 패널의 초승달 버튼을 누르면 화면 전체를 까맣게 덮음. 아몰레드는 까만 픽셀이 꺼져 배터리를 아끼고, 화면은 켜 둔 채 밝기를 최저로 낮춤
   - 까만 창은 터치를 통과시켜 매크로는 그대로 실행됨. 볼륨 키를 길게(약 0.8초) 누르면 해제
@@ -33,6 +37,9 @@
 
 - 수정 사항 반영
 
+<details>
+<summary><b>이전 버전 더 보기</b></summary>
+
 ### [1.17.0 — 2026-10-16](https://github.com/tohinata/app-releases/releases/tag/autoclicker-v1.17.0)
 
 - 매크로 녹화 — 메인 화면 '● 녹화로 매크로 만들기'. 투명한 막 위에서 탭·드래그로 조작하면 그대로 스텝이 되고(탭→클릭, 드래그→스와이프, 사이 간격은 실제 누른 시간 그대로), '완료' 를 누르면 매크로가 만들어짐. 조작은 아래 앱에 그대로 전달됨
@@ -41,9 +48,6 @@
 - 플로팅 패널의 설정·저장 팝업이 길어져 키보드에 취소/저장 버튼이 가리던 문제 수정 — 팝업을 위쪽으로 올리고, 내용이 화면 절반을 넘으면 팝업 안에서 스크롤
 - 설정에 '접어도 눈(보이기/숨기기) 버튼 보이기', '접어도 즐겨찾기 버튼 보이기' 옵션 추가(기본 켜짐) — 켜면 메뉴를 접어도 그 버튼이 남아 바로 쓸 수 있고, 끄면 접을 때 함께 숨음. 패널을 다시 열면 적용
 - 권한 확인 카드의 접근성 서비스 행에도 '설정 열기' 버튼 추가(켜져 있을 때도) — 배터리 최적화 행처럼 바로 설정으로 이동
-
-<details>
-<summary><b>이전 버전 더 보기</b></summary>
 
 ### [1.16.1 — 2026-10-16](https://github.com/tohinata/app-releases/releases/tag/autoclicker-v1.16.1)
 
