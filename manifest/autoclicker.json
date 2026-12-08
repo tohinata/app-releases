@@ -2,11 +2,11 @@
     "app":  "autoclicker",
     "name":  "오토클릭",
     "platform":  "android",
-    "version":  "1.19.1",
-    "versionCode":  31,
-    "url":  "https://github.com/tohinata/app-releases/releases/download/autoclicker-v1.19.1/AutoClicker-1.19.1.apk",
-    "sha256":  "909205c71d6a2713cc6ca69888abec73823bc56ca5ee1c77499ea7fef75db941",
-    "size":  843755,
+    "version":  "1.19.2",
+    "versionCode":  32,
+    "url":  "https://github.com/tohinata/app-releases/releases/download/autoclicker-v1.19.2/AutoClicker-1.19.2.apk",
+    "sha256":  "eb2420bb52e4edc8f9f1e3f8f3c47f45b86bf9d7298ad09d2b39587338efea88",
+    "size":  844027,
     "notes":  "- 수정 사항 반영",
-    "publishedAt":  "2026-12-09T07:10:45+09:00"
+    "publishedAt":  "2026-12-09T07:26:35+09:00"
 }

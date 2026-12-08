@@ -1,8 +1,8 @@
 # 오토클릭
 
-## ⬇ [AutoClicker-1.19.1.apk 받기](https://github.com/tohinata/app-releases/releases/download/autoclicker-v1.19.1/AutoClicker-1.19.1.apk)
+## ⬇ [AutoClicker-1.19.2.apk 받기](https://github.com/tohinata/app-releases/releases/download/autoclicker-v1.19.2/AutoClicker-1.19.2.apk)
 
-안드로이드 · 버전 **1.19.1** · 0.8MB · 2026-12-09
+안드로이드 · 버전 **1.19.2** · 0.8MB · 2026-12-09
 
 폰에서 이 페이지를 열고 위 링크를 누르면 APK 를 받습니다. 받은 파일을 열어 설치하세요.
 
@@ -13,7 +13,11 @@
 
 제목을 누르면 그 버전 릴리스(설치 파일)로 갑니다.
 
-### [1.19.1 — 2026-12-09 (최신)](https://github.com/tohinata/app-releases/releases/tag/autoclicker-v1.19.1)
+### [1.19.2 — 2026-12-09 (최신)](https://github.com/tohinata/app-releases/releases/tag/autoclicker-v1.19.2)
+
+- 수정 사항 반영
+
+### [1.19.1 — 2026-12-09](https://github.com/tohinata/app-releases/releases/tag/autoclicker-v1.19.1)
 
 - 수정 사항 반영
 
@@ -33,12 +37,12 @@
 
 - 수정 사항 반영
 
+<details>
+<summary><b>이전 버전 더 보기</b></summary>
+
 ### [1.17.1 — 2026-10-16](https://github.com/tohinata/app-releases/releases/tag/autoclicker-v1.17.1)
 
 - 수정 사항 반영
-
-<details>
-<summary><b>이전 버전 더 보기</b></summary>
 
 ### [1.17.0 — 2026-10-16](https://github.com/tohinata/app-releases/releases/tag/autoclicker-v1.17.0)
 
