@@ -2,11 +2,11 @@
     "app":  "instaget",
     "name":  "인스타 받기",
     "platform":  "android",
-    "version":  "0.1.3",
-    "versionCode":  4,
-    "url":  "https://github.com/tohinata/app-releases/releases/download/instaget-v0.1.3/InstaGet-0.1.3.apk",
-    "sha256":  "6fae95da8a0f8b4ee280b4201fc27c0bee048427cb65cd0c0a6a5a7bb21b6e04",
-    "size":  6101817,
+    "version":  "0.1.4",
+    "versionCode":  5,
+    "url":  "https://github.com/tohinata/app-releases/releases/download/instaget-v0.1.4/InstaGet-0.1.4.apk",
+    "sha256":  "bf8461bfe905e73a6d6ce3ac10b0ea4ee29102e072b36a5e6a81da36c4bed194",
+    "size":  6117153,
     "notes":  "- 수정 사항 반영",
-    "publishedAt":  "2026-12-15T08:16:46+09:00"
+    "publishedAt":  "2026-12-15T08:31:11+09:00"
 }

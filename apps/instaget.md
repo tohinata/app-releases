@@ -1,8 +1,8 @@
 # 인스타 받기
 
-## ⬇ [InstaGet-0.1.3.apk 받기](https://github.com/tohinata/app-releases/releases/download/instaget-v0.1.3/InstaGet-0.1.3.apk)
+## ⬇ [InstaGet-0.1.4.apk 받기](https://github.com/tohinata/app-releases/releases/download/instaget-v0.1.4/InstaGet-0.1.4.apk)
 
-안드로이드 · 버전 **0.1.3** · 5.8MB · 2026-12-15
+안드로이드 · 버전 **0.1.4** · 5.8MB · 2026-12-15
 
 폰에서 이 페이지를 열고 위 링크를 누르면 APK 를 받습니다. 받은 파일을 열어 설치하세요.
 
@@ -13,7 +13,11 @@
 
 제목을 누르면 그 버전 릴리스(설치 파일)로 갑니다.
 
-### [0.1.3 — 2026-12-15 (최신)](https://github.com/tohinata/app-releases/releases/tag/instaget-v0.1.3)
+### [0.1.4 — 2026-12-15 (최신)](https://github.com/tohinata/app-releases/releases/tag/instaget-v0.1.4)
+
+- 수정 사항 반영
+
+### [0.1.3 — 2026-12-15](https://github.com/tohinata/app-releases/releases/tag/instaget-v0.1.3)
 
 - 수정 사항 반영
 
